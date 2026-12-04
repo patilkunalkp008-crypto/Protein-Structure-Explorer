@@ -1,137 +1,71 @@
 # Protein-Structure-Explorer
+
 Python project for analyzing protein structures and amino acid composition using bioinformatics.
-Protein Structure Explorer
 
-A Python-based bioinformatics project for exploring protein structures and analyzing amino acid composition using real biological data.
+## Project Features
 
-Overview
+- Reads a protein structure from a PDB file (1CRN, crambin)
+- Extracts the amino acid sequence of each chain
+- Calculates amino acid count and percentage composition
+- Finds the most and least frequent amino acids
+- Exports a CSV report
+- Generates and saves a bar chart of amino acid composition
 
-Proteins are essential biological molecules composed of amino acids arranged in specific sequences and folded into three-dimensional structures.
+## Analysis Output
 
-Protein Structure Explorer is a computational biology project designed to process protein structure data and extract meaningful information about protein sequences and amino acid composition.
+For chain A of 1CRN:
 
-The project uses Python and bioinformatics tools to transform structural data into organized analytical results and scientific visualizations.
+- Total amino acids: 46
+- Most frequent: C (Cysteine) and T (Threonine), 6 each
+- Least frequent: D, E, F and L, 1 each
 
-Project Objectives
+## Results
 
-- Understand how protein structure data is represented.
-- Extract protein amino acid sequences from structural files.
-- Analyze amino acid composition and frequency.
-- Calculate the percentage distribution of amino acids.
-- Generate scientific charts to visualize protein composition.
-- Organize biological analysis results into reusable outputs.
+Output files are saved in the results folder:
 
-Features
+- amino_acid_report_chain_A.csv (Amino Acid, Count, Percentage)
+- amino_acid_composition_chain_A.png (bar chart)
 
-The project is being developed to include:
+![Amino Acid Composition](results/amino_acid_composition_chain_A.png)
 
-- Reading protein structure files in PDB format
-- Extracting amino acid sequences from protein structures
-- Calculating protein sequence length
-- Counting individual amino acids
-- Calculating amino acid composition and percentages
-- Generating graphical representations of amino acid distribution
-- Saving analysis results and charts for further study
+## Installation and Usage
 
-Technologies Used
+1. Clone the repository:
 
-- Python — data processing and analysis
-- Biopython — parsing protein structure data
-- Matplotlib — scientific data visualization
-- PDB format — protein structure data
+   
+   git clone https://github.com/patilkunalkp008-crypto/Protein-Structure-Explorer.git
+   
 
-Biological Data
+2. Install the required libraries:
 
-The project uses a protein structure from the Protein Data Bank (PDB).
+   
+   pip install biopython matplotlib
+   
 
-Initial protein dataset:
+3. Open src/protein_analyzer.py and change PROJECT_DIR to the path of the project folder on your computer.
 
-- Protein: Crambin
-- PDB ID: 1CRN
-- Data format: PDB
-- Data source: RCSB Protein Data Bank
+4. Run the script:
 
-Protein structure file:
+   
+   python src/protein_analyzer.py
+   
 
-https://files.rcsb.org/download/1CRN.pdb
+## Project Structure
 
-The downloaded structure file will be stored in the "data" directory.
-
-Project Structure
 
 Protein-Structure-Explorer/
-│
-├── data/
-│   └── 1CRN.pdb
-│
-├── src/
-│   └── protein_analyzer.py
-│
-├── results/
-│   ├── analysis results
-│   └── generated charts
-│
+├── data/        (1CRN.pdb)
+├── src/         (protein_analyzer.py)
+├── results/     (CSV report and PNG chart)
 ├── README.md
 ├── LICENSE
 └── .gitignore
 
-Installation
 
-Install the required Python libraries:
+## Project Status
 
-python -m pip install biopython matplotlib
+Completed: sequence extraction, amino acid composition, CSV report and visualization.
 
-If Python is not recognized by your terminal, use the full path to your Python executable followed by "-m pip install biopython matplotlib".
+## License
 
-Usage
-
-After downloading the protein structure file and completing the analysis script, run the project from the main project directory:
-
-python src/protein_analyzer.py
-
-The program will process the protein structure and generate the analysis outputs supported by the completed implementation.
-
-Expected Results
-
-The project aims to produce:
-
-- Extracted protein amino acid sequence
-- Total amino acid count
-- Amino acid frequency table
-- Amino acid composition percentages
-- Scientific visualization of amino acid distribution
-- Saved analysis results for further exploration
-
-Applications
-
-Protein sequence and composition analysis are useful introductory techniques in:
-
-- Bioinformatics
-- Computational biology
-- Protein sequence analysis
-- Biological data visualization
-- Scientific programming
-
-Project Status
-
-In Development
-
-The project is being developed incrementally. Features and results will be updated as the analysis pipeline is implemented, tested, and validated.
-
-Future Improvements
-
-Potential extensions include:
-
-- Support for additional protein structure files
-- Analysis of multiple protein chains
-- Protein structure visualization
-- Comparison of amino acid composition between proteins
-- Additional protein sequence statistics
-
-Author
-
-GitHub: "patilkunalkp008-crypto" (https://github.com/patilkunalkp008-crypto)
-
-License
-
-This project is licensed under the MIT License. See the "LICENSE" (LICENSE) file for details.
+MIT License
